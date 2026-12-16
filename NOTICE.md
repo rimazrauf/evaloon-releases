@@ -3,6 +3,9 @@
 Evaloon Editor is derived from OpenReel Video by Augustus Otu
 (https://github.com/Augani/openreel-video), commit `367d7e9`, used under the
 MIT License. The original copyright and license text are kept in `LICENSE`.
+The sequence code and the insert and overwrite code build on `sequences.ts` and
+`source-edit.ts` from a later version, OpenReel 2.0.1 (commit `d6bbac4`), under
+the same license.
 
 ## Third-party components
 
