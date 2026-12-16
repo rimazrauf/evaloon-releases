@@ -68,6 +68,16 @@ the animation frames. Chromium is used under the BSD 3-Clause License
 also carries other open-source components, each under its own license; the
 list ships with the program in its `LICENSE.headless_shell` file.
 
+## Bundled fonts
+
+The title fonts in `apps/web/public/fonts` come from Google Fonts, each under its
+own open licence (https://fonts.google.com/attribution).
+
+## Template pictures
+
+The photos in `apps/web/public/template-covers` were generated with AI
+(Higgsfield). The people, places and products in them aren't real.
+
 ## Optional download: offline voice
 
 Kokoro-82M (Apache-2.0) and eSpeak NG 1.52.0 (GPL-3.0-or-later) are not part of
